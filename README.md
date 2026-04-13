@@ -8,6 +8,8 @@ This project enables data owners to **monetize datasets** by setting prices, whi
 
 It showcases a **Web3 data economy**, where users retain ownership and control over their data without relying on centralized platforms.
 
+<img width="1920" height="1020" alt="Screenshot 2026-04-13 135333" src="https://github.com/user-attachments/assets/7a6b72b5-09e5-4cc8-87c8-8c0e1f81ee87" />
+
 ---
 
 ## 🧠 What It Does
